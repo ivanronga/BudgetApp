@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0F1F12;
+  --color-secondary: #617264;
+  --color-tertiary: #C4F442;
+  --color-neutral: #EEF6E7;
+  --color-surface: #FFFFFF;
+
+  --font-family-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-family-mono: 'DM Mono', ui-monospace, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #EEF6E7;
+}
+
+#root {
+  min-height: 100svh;
+}
